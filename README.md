@@ -7,7 +7,7 @@ An end-to-end computer vision pipeline utilizing the state-of-the-art **YOLOv8**
 
 ## 🚀 System Topology 
 
-fsdfs
+
 
 ```text
  [Raw Downloaded Data] ──► [YOLO Structural Audit] ──► [Train/Val/Test Splitting]
